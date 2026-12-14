@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Write the one-line late excuse to /output/entry.txt."""
+# The goat's friend earns the inheritance one gate-hold at a time.
 
 import os
 
